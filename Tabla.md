@@ -1,4 +1,4 @@
-# Mini Proyecto
+# Proyecto
 
 - Programación Funcional y Reactiva
 
